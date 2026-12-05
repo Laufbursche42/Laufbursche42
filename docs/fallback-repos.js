@@ -282,7 +282,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/nv-lb-edition/releases/download/v1.0.129/nv-lb-edition-v1.0.129.apk"
     },
-    "dlCount": 4109
+    "dlCount": 4130
   },
   {
     "name": "nv-swd-recovery",
@@ -300,7 +300,7 @@ window.FALLBACK_REPOS = [
     "name": "nv-unlock",
     "description": "Laufbursche Edition Navee unlock tool",
     "language": "JavaScript",
-    "stargazers_count": 2,
+    "stargazers_count": 3,
     "forks_count": 0,
     "hasPages": true,
     "homepage": "https://laufbursche42.github.io/nv-unlock/",
