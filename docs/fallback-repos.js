@@ -55,7 +55,7 @@ window.FALLBACK_REPOS = [
     "description": "Laufbursche Edition EGRET unlock tool",
     "language": "JavaScript",
     "stargazers_count": 1,
-    "forks_count": 0,
+    "forks_count": 1,
     "hasPages": true,
     "homepage": "https://laufbursche42.github.io/eg-unlock/",
     "archived": false,
@@ -282,7 +282,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/nv-lb-edition/releases/download/v1.0.129/nv-lb-edition-v1.0.129.apk"
     },
-    "dlCount": 4186
+    "dlCount": 4198
   },
   {
     "name": "nv-swd-recovery",
@@ -356,7 +356,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/sf-lb-edition/releases/download/v1.0.30/sf-lb-edition-v1.0.30.apk"
     },
-    "dlCount": 486
+    "dlCount": 488
   },
   {
     "name": "sf-unlock",
@@ -387,7 +387,7 @@ window.FALLBACK_REPOS = [
     "description": "Laufbursche Edition Segway/Ninebot unlock tool",
     "language": "JavaScript",
     "stargazers_count": 3,
-    "forks_count": 0,
+    "forks_count": 1,
     "hasPages": true,
     "homepage": "https://laufbursche42.github.io/sw-unlock/",
     "archived": false,
