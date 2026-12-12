@@ -282,7 +282,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/nv-lb-edition/releases/download/v1.0.129/nv-lb-edition-v1.0.129.apk"
     },
-    "dlCount": 4274
+    "dlCount": 4283
   },
   {
     "name": "nv-swd-recovery",
@@ -337,7 +337,7 @@ window.FALLBACK_REPOS = [
     "description": "Laufbursche Edition RCB unlock tool",
     "language": "JavaScript",
     "stargazers_count": 0,
-    "forks_count": 0,
+    "forks_count": 1,
     "hasPages": true,
     "homepage": "https://laufbursche42.github.io/rcb-unlock/",
     "archived": false,
@@ -356,7 +356,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/sf-lb-edition/releases/download/v1.0.30/sf-lb-edition-v1.0.30.apk"
     },
-    "dlCount": 503
+    "dlCount": 505
   },
   {
     "name": "sf-unlock",
