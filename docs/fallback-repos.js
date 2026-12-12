@@ -250,7 +250,7 @@ window.FALLBACK_REPOS = [
     "name": "niu-update",
     "description": "Update NIU E-Scooters with US/EU/DE Firmware",
     "language": "JavaScript",
-    "stargazers_count": 2,
+    "stargazers_count": 3,
     "forks_count": 0,
     "hasPages": true,
     "homepage": "https://laufbursche42.github.io/niu-update/",
@@ -282,7 +282,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/nv-lb-edition/releases/download/v1.0.129/nv-lb-edition-v1.0.129.apk"
     },
-    "dlCount": 4283
+    "dlCount": 4300
   },
   {
     "name": "nv-swd-recovery",
@@ -356,7 +356,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/sf-lb-edition/releases/download/v1.0.30/sf-lb-edition-v1.0.30.apk"
     },
-    "dlCount": 505
+    "dlCount": 507
   },
   {
     "name": "sf-unlock",
@@ -456,7 +456,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/tr-lb-edition/releases/download/v1.1.50/Laufbursche-Edition-v1.1.50.apk"
     },
-    "dlCount": 866
+    "dlCount": 870
   },
   {
     "name": "trbm-unlock",
