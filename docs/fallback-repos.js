@@ -220,7 +220,7 @@ window.FALLBACK_REPOS = [
       "mac": "https://github.com/Laufbursche42/leat/releases/download/v0.1.5/leat-macos",
       "win": "https://github.com/Laufbursche42/leat/releases/download/v0.1.5/leat.exe"
     },
-    "dlCount": 49
+    "dlCount": 51
   },
   {
     "name": "mvagusta-unlock",
@@ -274,7 +274,7 @@ window.FALLBACK_REPOS = [
     "name": "nv-lb-edition",
     "description": "An Alternative Android APP for Navee E-Scooters",
     "language": "HTML",
-    "stargazers_count": 14,
+    "stargazers_count": 15,
     "forks_count": 4,
     "hasPages": false,
     "homepage": "",
@@ -282,13 +282,13 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/nv-lb-edition/releases/download/v1.0.129/nv-lb-edition-v1.0.129.apk"
     },
-    "dlCount": 4374
+    "dlCount": 4383
   },
   {
     "name": "nv-swd-recovery",
     "description": "SWD Recovery Tool for Navee motor controllers for NT5 Max (9301), NT3 Pro (12401), ST3 Pro (12501 + 3801), GT3 Pro (12601 + 3401), GT3 (3501), GT3 Max (3601), ST3 (3701) E-Scooters",
     "language": "JavaScript",
-    "stargazers_count": 0,
+    "stargazers_count": 1,
     "forks_count": 0,
     "hasPages": true,
     "homepage": "https://laufbursche42.github.io/nv-swd-recovery/",
@@ -356,7 +356,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/sf-lb-edition/releases/download/v1.0.30/sf-lb-edition-v1.0.30.apk"
     },
-    "dlCount": 517
+    "dlCount": 530
   },
   {
     "name": "sf-unlock",
@@ -456,7 +456,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/tr-lb-edition/releases/download/v1.1.50/Laufbursche-Edition-v1.1.50.apk"
     },
-    "dlCount": 886
+    "dlCount": 888
   },
   {
     "name": "trbm-unlock",
