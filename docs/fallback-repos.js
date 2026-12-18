@@ -282,7 +282,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/nv-lb-edition/releases/download/v1.0.129/nv-lb-edition-v1.0.129.apk"
     },
-    "dlCount": 4415
+    "dlCount": 4421
   },
   {
     "name": "nv-swd-recovery",
@@ -356,7 +356,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/sf-lb-edition/releases/download/v1.0.30/sf-lb-edition-v1.0.30.apk"
     },
-    "dlCount": 536
+    "dlCount": 538
   },
   {
     "name": "sf-unlock",
@@ -386,7 +386,7 @@ window.FALLBACK_REPOS = [
     "name": "sw-unlock",
     "description": "Laufbursche Edition Segway/Ninebot unlock tool",
     "language": "JavaScript",
-    "stargazers_count": 3,
+    "stargazers_count": 4,
     "forks_count": 1,
     "hasPages": true,
     "homepage": "https://laufbursche42.github.io/sw-unlock/",
