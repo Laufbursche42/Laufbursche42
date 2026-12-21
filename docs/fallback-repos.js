@@ -274,7 +274,7 @@ window.FALLBACK_REPOS = [
     "name": "nv-lb-edition",
     "description": "An Alternative Android APP for Navee E-Scooters",
     "language": "HTML",
-    "stargazers_count": 15,
+    "stargazers_count": 16,
     "forks_count": 4,
     "hasPages": false,
     "homepage": "",
@@ -456,7 +456,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/tr-lb-edition/releases/download/v1.1.50/Laufbursche-Edition-v1.1.50.apk"
     },
-    "dlCount": 890
+    "dlCount": 891
   },
   {
     "name": "trbm-unlock",
