@@ -210,7 +210,7 @@ window.FALLBACK_REPOS = [
     "name": "leat",
     "description": "Telemetry Data Charts for Laufbursche Edition APP route and ride recordings.",
     "language": "Go",
-    "stargazers_count": 0,
+    "stargazers_count": 1,
     "forks_count": 1,
     "hasPages": false,
     "homepage": "",
@@ -282,7 +282,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/nv-lb-edition/releases/download/v1.0.129/nv-lb-edition-v1.0.129.apk"
     },
-    "dlCount": 4703
+    "dlCount": 4708
   },
   {
     "name": "nv-swd-recovery",
