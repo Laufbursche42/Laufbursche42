@@ -282,13 +282,13 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/nv-lb-edition/releases/download/v1.0.129/nv-lb-edition-v1.0.129.apk"
     },
-    "dlCount": 4793
+    "dlCount": 4798
   },
   {
     "name": "nv-swd-recovery",
     "description": "SWD Recovery Tool for Navee motor controllers for NT5 Max (9301), NT3 Pro (12401), ST3 Pro (12501 + 3801), GT3 Pro (12601 + 3401), GT3 (3501), GT3 Max (3601), ST3 (3701) E-Scooters",
     "language": "JavaScript",
-    "stargazers_count": 1,
+    "stargazers_count": 2,
     "forks_count": 0,
     "hasPages": true,
     "homepage": "https://laufbursche42.github.io/nv-swd-recovery/",
@@ -356,7 +356,7 @@ window.FALLBACK_REPOS = [
     "downloads": {
       "apk": "https://github.com/Laufbursche42/sf-lb-edition/releases/download/v1.0.30/sf-lb-edition-v1.0.30.apk"
     },
-    "dlCount": 572
+    "dlCount": 573
   },
   {
     "name": "sf-unlock",
